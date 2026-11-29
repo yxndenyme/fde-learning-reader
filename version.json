@@ -1,5 +1,5 @@
 {
-  "source_revision": "97174a6edc06626e5fb7180f67e4be9a0cfec0b6",
+  "source_revision": "07737cb7e8946ec253d1c48847d0695ff82c7e09",
   "content_sha256": "407f03a142b5a07ee464ffafeecdb0f79e442df0b7b85419b64c19acc5d3b98d",
   "question_count": 540,
   "selected_count": 36,
@@ -57,8 +57,9 @@
     "12_投递与职业决策.md": 41
   },
   "career_issues": [
+    "2026-11-30",
     "2026-11-23",
     "2026-11-20"
   ],
-  "career_sha256": "a55d85d3b50032b353e5cb2f933f8ca686ba472f89e42d62ead5ecfb89b3dec0"
+  "career_sha256": "34d0da1752868d0f6a64eafc55eaab00ef620c5c92143f8ed0c0cecccc85e34c"
 }
