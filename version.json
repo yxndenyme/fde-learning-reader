@@ -1,5 +1,5 @@
 {
-  "source_revision": "758006acec4e7012d252c45b232a1383b38f4bdd",
+  "source_revision": "a7a9c68f4a905a166de3b6e1f43cd60c270b229a",
   "content_sha256": "4e0c57288672811c38561f9cf912021a47bfbef340b23b3085565fbfaadc502f",
   "question_count": 540,
   "selected_count": 36,
@@ -61,5 +61,5 @@
     "2026-11-23",
     "2026-11-20"
   ],
-  "career_sha256": "34d0da1752868d0f6a64eafc55eaab00ef620c5c92143f8ed0c0cecccc85e34c"
+  "career_sha256": "4ae26cd073e6fe8ae54b4fd23aa412d03f048e2992a27de3e19d092509840930"
 }
